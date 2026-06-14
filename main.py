@@ -1,0 +1,5 @@
+print("Welcome to Replit!")
+print("Replit is an online coding platform.")
+print("You can write, run, and share code easily.")
+print("It supports Python, HTML, Java, C++, and many more languages.")
+print("No installation is required. Just open browser and start coding!")
